@@ -1,0 +1,161 @@
+@font-face {
+  font-family: "montserrat";
+  src: url("./fonts/Montserrat/Montserrat-Italic-VariableFont_wght.ttf")
+    format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "montserrat_bold";
+  src: url("./fonts/Montserrat/static/Montserrat-BlackItalic.ttf")
+    format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #011031;
+  font-family: "Questrial", sans-serif;
+}
+
+/* BARRA SUPERIOR */
+
+.topbar {
+  color: white;
+  display: flex;
+  justify-content: left;
+  padding-left: 220px;
+}
+.containertop {
+  background: white;
+}
+
+.topbar p {
+  padding-right: 30px;
+}
+.topbar img {
+  padding-top: 13px;
+  width: 25px;
+  height: 20px;
+}
+.selector {
+  padding-top: 13px;
+  padding-left: 10px;
+}
+.topbar select {
+  background-color: #011031;
+  color: white;
+  border: 0px;
+}
+
+/* HEADER */
+
+header {
+  background-color: white;
+  display: flex;
+  align-items: center;
+}
+header li {
+  padding: 10px 60px;
+  border-right: 1px solid black;
+  font-size: large;
+}
+.home {
+  color: #041b55;
+  font-weight: bold;
+}
+header img {
+  padding-left: 220px;
+  padding-right: 30px;
+}
+header ul {
+  display: flex;
+  list-style: none;
+}
+
+/* PRINCIPAL */
+
+.main {
+  height: 700px;
+  background-image: url(./images/fotomain.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100%;
+  /* ALINEADOS CENTRO UNO ENCIMA DE OTRO */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.maintext {
+  padding-right: 600px;
+  color: #041b55;
+  font-size: xx-large;
+}
+.main h3 {
+  padding-right: 237px;
+}
+.main h1 {
+  font-style: "montserrat_bold", sans-serif;
+  font-weight: 900;
+  text-align: left;
+  padding-left: 225px;
+}
+.cajaboton {
+  padding-right: 1290px;
+}
+.boton {
+  border: 1px solid white;
+  background-color: white;
+  color: #062679;
+  font-weight: bold;
+  border-radius: 10px;
+  padding: 5px 35px;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 40px 0;
+  height: 100%;
+  background-color: #041b55;
+  display: flex;
+  align-items: center;
+}
+
+/* texto footer */
+
+footer p,
+h2 {
+  color: white;
+  white-space: pre-line;
+  padding: 0px 50px;
+}
+footer h2 {
+  padding-right: 50px;
+  font-style: "montserrat_bold", sans-serif;
+  font-weight: 900;
+  border-right: 2px solid white;
+  text-justify: distribute-all-lines;
+  white-space: pre-line;
+}
+footer {
+  padding-left: 100px;
+}
+footer p {
+  text-align: justify;
+  font-size: large;
+}
+.cajaboton2 {
+  border: 1px solid white;
+  background-color: white;
+  color: #062679;
+  font-weight: bold;
+  border-radius: 10px;
+  padding: 10px 35px;
+}
